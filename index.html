@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rishi Odyssey 🎮</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <div id="app" class="app-container">
+    <!-- TOP NAVBAR: LEVEL & AVATAR -->
+    <header class="topbar glass-panel">
+      <div class="profile-section">
+        <div class="avatar-container" id="avatar-icon">🧑‍🚀</div>
+        <div class="profile-details">
+          <h1 class="player-name">RISHI</h1>
+          <div class="level-badge" id="level-display">Level 1: Beginner</div>
+        </div>
+      </div>
+      
+      <div class="xp-section">
+        <div class="xp-info">
+          <span class="xp-label">XP</span>
+          <span class="xp-value" id="xp-text">0 / 200</span>
+        </div>
+        <div class="xp-bar-container">
+          <div class="xp-bar-fill" id="xp-fill"></div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-layout">
+      <!-- LEFT COLUMN: DAILY COMBAT LOOP -->
+      <section class="combat-loop ui-section">
+        <h2 class="section-title">🌀 Daily Combat Loop</h2>
+        <div class="loop-grid">
+          <!-- Morning -->
+          <div class="loop-card phase-morning">
+            <div class="phase-icon">🌅</div>
+            <h3>Morning (08:00–10:00)</h3>
+            <ul>
+              <li>Guitar practice (20 mins)</li>
+              <li>Reading (20 mins)</li>
+              <li>Tech/Science videos (30 mins)</li>
+            </ul>
+          </div>
+          <!-- Creator Phase -->
+          <div class="loop-card phase-creator">
+            <div class="phase-icon">☀️</div>
+            <h3>Creator Phase (11:00–14:00)</h3>
+            <ul>
+              <li>Build projects (3D pen/robotics/DIY)</li>
+              <li>Film content for YouTube</li>
+              <li>Roblox Studio coding</li>
+            </ul>
+          </div>
+          <!-- Recharge -->
+          <div class="loop-card phase-recharge">
+            <div class="phase-icon">🔋</div>
+            <h3>Recharge (14:00–16:00)</h3>
+            <ul>
+              <li>Lunch & Rest</li>
+              <li>Max 1 hr screen time</li>
+            </ul>
+          </div>
+          <!-- Evening -->
+          <div class="loop-card phase-evening">
+            <div class="phase-icon">🌆</div>
+            <h3>Evening (16:30–19:30)</h3>
+            <ul>
+              <li>Outdoor play (football)</li>
+              <li>Social activity</li>
+              <li>Video editing (CapCut)</li>
+            </ul>
+          </div>
+          <!-- Night -->
+          <div class="loop-card phase-night">
+            <div class="phase-icon">🌙</div>
+            <h3>Night (20:00–21:30)</h3>
+            <ul>
+              <li>Family time & Progress review</li>
+              <li>Shutdown routine</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- RIGHT COLUMN: MISSIONS, CALENDAR, MAP -->
+      <div class="right-column">
+        
+        <!-- MAP & BADGES -->
+        <section class="progression-system ui-section">
+          
+          <div class="map-container glass-panel">
+            <h2 class="section-title">🗺️ Odyssey Map</h2>
+            <div class="map-path" id="map-path">
+              <!-- JS will populate nodes -->
+            </div>
+          </div>
+          
+          <div class="badges-container glass-panel">
+            <h2 class="section-title">🏆 Badge Vault</h2>
+            <div class="badge-grid" id="badge-grid">
+              <!-- JS will populate badges -->
+            </div>
+          </div>
+
+        </section>
+
+        <!-- MISSION DATA SHEETS -->
+        <section class="mission-sheets ui-section">
+          <h2 class="section-title">⚔️ Mission Data Sheets</h2>
+          <p class="section-subtitle">Select a mission for guidance. Completion grants XP via Calendar.</p>
+          <div class="mission-carousel" id="mission-carousel">
+            <!-- JS will populate missions -->
+          </div>
+        </section>
+
+        <!-- CALENDAR TRACKING SYSTEM -->
+        <section class="calendar-system ui-section glass-panel">
+          <h2 class="section-title">📅 60-Day Mission Log</h2>
+          <div class="calendar-legend">
+            <span class="legend-item"><div class="mission-dot type-architect"></div> Architect</span>
+            <span class="legend-item"><div class="mission-dot type-maker"></div> Maker</span>
+            <span class="legend-item"><div class="mission-dot type-ai"></div> AI</span>
+            <span class="legend-item"><div class="mission-dot type-physical"></div> Physical</span>
+          </div>
+          <div class="calendar-scroll-area">
+            <div class="calendar-grid" id="calendar-grid">
+              <!-- JS will populate 60 days here -->
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- MISSION LOG BOTTOM BAR -->
+    <footer class="mission-log terminal-panel" id="mission-log-panel">
+      <div class="log-header">
+        <span class="terminal-title">📜 ACTIVITY LOG_</span>
+        <button id="clear-log-btn" class="log-btn">Clear</button>
+      </div>
+      <div class="log-entries" id="log-entries">
+        <!-- JS logs go here -->
+      </div>
+    </footer>
+  </div>
+
+  <audio id="bg-music" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_2d83ab9a47.mp3?filename=uplifting-electronic-105151.mp3" loop preload="auto"></audio>
+  
+  <script src="app.js"></script>
+</body>
+</html>
